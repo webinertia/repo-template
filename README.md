@@ -67,9 +67,10 @@ second copy here.
 The Stryker badge embeds the branch segment - update it in both the badge URL and the
 dashboard link whenever the default branch changes.
 
-**Do not point the CI badge at `continuous-integration.yml`.** A consumer repository has no
-such file, so that URL 404s. The required-route URL above is the one GitHub's own "Create
-status badge" dialog produces, because the workflow file lives in the config repository.
+**Do not point the CI badge at the repository-local path,
+`/actions/workflows/continuous-integration.yml`.** A consumer repository has no such file,
+so that URL 404s. The required-route URL above is the one GitHub's own "Create status
+badge" dialog produces, because the workflow file lives in the config repository.
 
 ## Quality gates
 
